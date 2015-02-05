@@ -39,12 +39,12 @@ Follow Instructions to get up and running:
 
 FOR WINDOWS:
 
-###	JDK 7 .
+###	JDK 7
 *	Download → http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html .
 *	Run .exe file and install appropriate version (32-bit/64-bit) .
 *	Follow through install wizard.
 
-###	Neo4j .
+###	Neo4j
 *	Download Neo4j 1.9.8 (zip) at http://neo4j.com/download/other-releases/ .
 *	Extract folder to program files.
 *	Open unzipped neo4j-community-1.9.8 folder in program files .
@@ -60,21 +60,21 @@ FOR WINDOWS:
 *  After install is complete type "neo4j status"
 *  If "RUNNING" appears then neo4j has been successfully installed.
 
-###	IntelliJ.
+###	IntelliJ
 *	https://www.jetbrains.com/idea/download/ → download intelliJ community edition.
 *	Open and run the .exe file. 
 *	Follow through the setup wizard and install.
 
-###	GIT.
+###	GIT
 *	Download GIT → http://git-scm.com/downloads .
 *	Run .exe file and install.
 *	Follow through the wizard and click option for “Use Git from the Windows Command Prompt".
 
-###	Java SE Runtime Environment 7.
+###	Java SE Runtime Environment 7
 *	Ensure you have this version of Java, if not then download it here http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html .
 	Run .exe file and install using wizard.
 
-###	Startup. 
+###	Startup
 *	Run Neo4j → open as administrator (used powershell, right click and click open as administrator) in command box type “neo4j start”. 
 *	In command prompt, type “cd..” till you push back to just windows.
 *	Then type the path to where you want to run the application from. Eg “cd .\Users\ckang1\Documents\Facewall”.
